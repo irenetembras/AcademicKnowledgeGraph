@@ -1,0 +1,29 @@
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environment
+.venv/
+
+# IDE configuration
+.vscode/
+
+# Generated data
+data/processed/
+
+# Generated ontologies
+ontology/*_inferred.owl
+
+# Trained models
+*.joblib
+*.pkl
+
+# Temporary files
+*.tmp
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
