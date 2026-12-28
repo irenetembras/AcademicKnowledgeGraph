@@ -1,0 +1,354 @@
+
+======================================================================
+AIISO
+======================================================================
+File: aiiso.rdf
+Triples: 306
+Named classes: 16
+Object properties: 0
+Datatype properties: 0
+Other RDF properties: 10
+
+Ontology imports:
+None declared
+
+CLASSES
+Center | http://purl.org/vocab/aiiso/schema#Center
+College | http://purl.org/vocab/aiiso/schema#College
+Course | http://purl.org/vocab/aiiso/schema#Course
+Department | http://purl.org/vocab/aiiso/schema#Department
+Division | http://purl.org/vocab/aiiso/schema#Division
+Faculty | http://purl.org/vocab/aiiso/schema#Faculty
+Institute | http://purl.org/vocab/aiiso/schema#Institute
+Institution | http://purl.org/vocab/aiiso/schema#Institution
+KnowledgeGrouping | http://purl.org/vocab/aiiso/schema#KnowledgeGrouping
+Module | http://purl.org/vocab/aiiso/schema#Module
+Organization | http://xmlns.com/foaf/0.1/Organization
+Programme | http://purl.org/vocab/aiiso/schema#Programme
+ResearchGroup | http://purl.org/vocab/aiiso/schema#ResearchGroup
+School | http://purl.org/vocab/aiiso/schema#School
+Subject | http://purl.org/vocab/aiiso/schema#Subject
+organizationalUnit | http://purl.org/vocab/aiiso/schema#organizationalUnit | Domain: Organization | Range: Organization
+
+OBJECT PROPERTIES
+
+DATATYPE PROPERTIES
+
+OTHER RDF PROPERTIES
+code | http://purl.org/vocab/aiiso/schema#code | Range: string
+description | http://purl.org/vocab/aiiso/schema#description | Range: string
+knowledgeGrouping | http://purl.org/vocab/aiiso/schema#knowledgeGrouping | Range: KnowledgeGrouping
+name | http://purl.org/vocab/aiiso/schema#name | Range: string
+organization | http://purl.org/vocab/aiiso/schema#organization | Domain: Organization | Range: Organization
+organizationalUnit | http://purl.org/vocab/aiiso/schema#organizationalUnit | Domain: Organization | Range: Organization
+part_of | http://purl.org/vocab/aiiso/schema#part_of | Domain: Organization | Range: Organization
+responsibilityOf | http://purl.org/vocab/aiiso/schema#responsibilityOf | Range: Agent
+responsibleFor | http://purl.org/vocab/aiiso/schema#responsibleFor | Domain: Agent
+teaches | http://purl.org/vocab/aiiso/schema#teaches | Domain: Organization | Range: KnowledgeGrouping
+
+======================================================================
+SKOS
+======================================================================
+File: skos.rdf
+Triples: 236
+Named classes: 4
+Object properties: 17
+Datatype properties: 1
+Other RDF properties: 10
+
+Ontology imports:
+None declared
+
+CLASSES
+Collection | http://www.w3.org/2004/02/skos/core#Collection
+Concept | http://www.w3.org/2004/02/skos/core#Concept
+ConceptScheme | http://www.w3.org/2004/02/skos/core#ConceptScheme
+OrderedCollection | http://www.w3.org/2004/02/skos/core#OrderedCollection
+
+OBJECT PROPERTIES
+broadMatch | http://www.w3.org/2004/02/skos/core#broadMatch
+broader | http://www.w3.org/2004/02/skos/core#broader
+broaderTransitive | http://www.w3.org/2004/02/skos/core#broaderTransitive
+closeMatch | http://www.w3.org/2004/02/skos/core#closeMatch
+exactMatch | http://www.w3.org/2004/02/skos/core#exactMatch
+hasTopConcept | http://www.w3.org/2004/02/skos/core#hasTopConcept | Domain: ConceptScheme | Range: Concept
+inScheme | http://www.w3.org/2004/02/skos/core#inScheme | Range: ConceptScheme
+mappingRelation | http://www.w3.org/2004/02/skos/core#mappingRelation
+member | http://www.w3.org/2004/02/skos/core#member | Domain: Collection
+memberList | http://www.w3.org/2004/02/skos/core#memberList | Domain: OrderedCollection
+narrowMatch | http://www.w3.org/2004/02/skos/core#narrowMatch
+narrower | http://www.w3.org/2004/02/skos/core#narrower
+narrowerTransitive | http://www.w3.org/2004/02/skos/core#narrowerTransitive
+related | http://www.w3.org/2004/02/skos/core#related
+relatedMatch | http://www.w3.org/2004/02/skos/core#relatedMatch
+semanticRelation | http://www.w3.org/2004/02/skos/core#semanticRelation | Domain: Concept | Range: Concept
+topConceptOf | http://www.w3.org/2004/02/skos/core#topConceptOf | Domain: Concept | Range: ConceptScheme
+
+DATATYPE PROPERTIES
+notation | http://www.w3.org/2004/02/skos/core#notation
+
+OTHER RDF PROPERTIES
+altLabel | http://www.w3.org/2004/02/skos/core#altLabel
+changeNote | http://www.w3.org/2004/02/skos/core#changeNote
+definition | http://www.w3.org/2004/02/skos/core#definition
+editorialNote | http://www.w3.org/2004/02/skos/core#editorialNote
+example | http://www.w3.org/2004/02/skos/core#example
+hiddenLabel | http://www.w3.org/2004/02/skos/core#hiddenLabel
+historyNote | http://www.w3.org/2004/02/skos/core#historyNote
+note | http://www.w3.org/2004/02/skos/core#note
+prefLabel | http://www.w3.org/2004/02/skos/core#prefLabel
+scopeNote | http://www.w3.org/2004/02/skos/core#scopeNote
+
+======================================================================
+ELM
+======================================================================
+File: ELM.ttl
+Triples: 1535
+Named classes: 47
+Object properties: 115
+Datatype properties: 39
+Other RDF properties: 1
+
+Ontology imports:
+http://data.europa.eu/m8g/
+http://data.europa.eu/snb/model/elm/
+http://purl.org/dc/terms/
+http://www.w3.org/1999/02/22-rdf-syntax-ns#
+http://www.w3.org/2004/02/skos/core#
+http://www.w3.org/ns/adms#
+http://www.w3.org/ns/locn#
+http://www.w3.org/ns/person#
+http://www.w3.org/ns/regorg#
+http://xmlns.com/foaf/0.1/
+https://www.w3.org/2018/credentials#
+
+CLASSES
+Accreditation | http://data.europa.eu/snb/model/elm/Accreditation
+Address | http://data.europa.eu/snb/model/elm/Address
+Agent | http://data.europa.eu/snb/model/elm/Agent
+Amount | http://data.europa.eu/snb/model/elm/Amount
+AwardingBody | http://data.europa.eu/snb/model/elm/AwardingBody
+AwardingOpportunity | http://data.europa.eu/snb/model/elm/AwardingOpportunity
+AwardingProcess | http://data.europa.eu/snb/model/elm/AwardingProcess
+Claim | http://data.europa.eu/snb/model/elm/Claim
+ContactPoint | http://data.europa.eu/snb/model/elm/ContactPoint
+CreditPoint | http://data.europa.eu/snb/model/elm/CreditPoint
+DisplayDetail | http://data.europa.eu/snb/model/elm/DisplayDetail
+DisplayParameter | http://data.europa.eu/snb/model/elm/DisplayParameter
+EuropeanDigitalCredential | http://data.europa.eu/snb/model/elm/EuropeanDigitalCredential
+EuropeanDigitalPresentation | http://data.europa.eu/snb/model/elm/EuropeanDigitalPresentation
+Evidence | http://data.europa.eu/snb/model/elm/Evidence
+GradingScheme | http://data.europa.eu/snb/model/elm/GradingScheme
+Grant | http://data.europa.eu/snb/model/elm/Grant
+Group | http://data.europa.eu/snb/model/elm/Group
+Identifier | http://data.europa.eu/snb/model/elm/Identifier
+IndividualDisplay | http://data.europa.eu/snb/model/elm/IndividualDisplay
+LearningAchievement | http://data.europa.eu/snb/model/elm/LearningAchievement
+LearningAchievementSpecification | http://data.europa.eu/snb/model/elm/LearningAchievementSpecification
+LearningActivity | http://data.europa.eu/snb/model/elm/LearningActivity
+LearningActivitySpecification | http://data.europa.eu/snb/model/elm/LearningActivitySpecification
+LearningAssessment | http://data.europa.eu/snb/model/elm/LearningAssessment
+LearningAssessmentSpecification | http://data.europa.eu/snb/model/elm/LearningAssessmentSpecification
+LearningEntitlement | http://data.europa.eu/snb/model/elm/LearningEntitlement
+LearningEntitlementSpecification | http://data.europa.eu/snb/model/elm/LearningEntitlementSpecification
+LearningOpportunity | http://data.europa.eu/snb/model/elm/LearningOpportunity
+LearningOutcome | http://data.europa.eu/snb/model/elm/LearningOutcome
+LegalIdentifier | http://data.europa.eu/snb/model/elm/LegalIdentifier
+Mailbox | http://data.europa.eu/snb/model/elm/Mailbox
+MediaObject | http://data.europa.eu/snb/model/elm/MediaObject
+Note | http://data.europa.eu/snb/model/elm/Note
+Organisation | http://data.europa.eu/snb/model/elm/Organisation
+Person | http://data.europa.eu/snb/model/elm/Person
+Phone | http://data.europa.eu/snb/model/elm/Phone
+PriceDetail | http://data.europa.eu/snb/model/elm/PriceDetail
+Qualification | http://data.europa.eu/snb/model/elm/Qualification
+QualificationReference | http://data.europa.eu/snb/model/elm/QualificationReference
+ResultCategory | http://data.europa.eu/snb/model/elm/ResultCategory
+ResultDistribution | http://data.europa.eu/snb/model/elm/ResultDistribution
+ShaclValidator2017 | http://data.europa.eu/snb/model/elm/ShaclValidator2017
+ShortenedGrading | http://data.europa.eu/snb/model/elm/ShortenedGrading
+Specification | http://data.europa.eu/snb/model/elm/Specification
+VerificationCheck | http://data.europa.eu/snb/model/elm/VerificationCheck
+WebResource | http://data.europa.eu/snb/model/elm/WebResource
+
+OBJECT PROPERTIES
+EQFLevel | http://data.europa.eu/snb/model/elm/EQFLevel | Domain: Qualification | Range: Concept
+ISCEDFCode | http://data.europa.eu/snb/model/elm/ISCEDFCode | Domain: LearningAchievementSpecification | Range: Concept
+NQFLevel | http://data.europa.eu/snb/model/elm/NQFLevel | Domain: Qualification | Range: Concept
+accreditation | http://data.europa.eu/snb/model/elm/accreditation | Range: Accreditation
+accreditingAgent | http://data.europa.eu/snb/model/elm/accreditingAgent | Domain: Accreditation | Range: Organisation
+additionalNote | http://data.europa.eu/snb/model/elm/additionalNote | Range: Note
+address | http://data.europa.eu/snb/model/elm/address | Range: Address
+admissionProcedure | http://data.europa.eu/snb/model/elm/admissionProcedure | Domain: LearningOpportunity | Range: Note
+amount | http://data.europa.eu/snb/model/elm/amount | Domain: PriceDetail | Range: Amount
+assessedBy | http://data.europa.eu/snb/model/elm/assessedBy | Domain: LearningAssessment | Range: Agent
+assessmentStatus | http://data.europa.eu/snb/model/elm/assessmentStatus | Domain: LearningAssessment | Range: string
+attachment | http://data.europa.eu/snb/model/elm/attachment | Domain: EuropeanDigitalCredential | Range: MediaObject
+attachmentType | http://data.europa.eu/snb/model/elm/attachmentType | Domain: MediaObject | Range: Concept
+awardedBy | http://data.europa.eu/snb/model/elm/awardedBy | Domain: Claim | Range: AwardingProcess
+awardingBody | http://data.europa.eu/snb/model/elm/awardingBody | Range: Organisation
+awardingOpportunity | http://data.europa.eu/snb/model/elm/awardingOpportunity | Domain: LearningAchievementSpecification | Range: AwardingOpportunity
+awards | http://data.europa.eu/snb/model/elm/awards | Range: Claim
+bannerImage | http://data.europa.eu/snb/model/elm/bannerImage | Domain: LearningOpportunity | Range: MediaObject
+citizenshipCountry | http://data.europa.eu/snb/model/elm/citizenshipCountry | Domain: Person | Range: Concept
+contactForm | http://data.europa.eu/snb/model/elm/contactForm | Domain: ContactPoint | Range: WebResource
+contactPoint | http://data.europa.eu/snb/model/elm/contactPoint | Domain: Agent | Range: ContactPoint
+contentEncoding | http://data.europa.eu/snb/model/elm/contentEncoding | Domain: MediaObject | Range: Concept
+contentType | http://data.europa.eu/snb/model/elm/contentType | Domain: MediaObject | Range: Concept
+countryCode | http://data.europa.eu/snb/model/elm/countryCode | Range: Concept
+credentialProfiles | http://data.europa.eu/snb/model/elm/credentialProfiles | Domain: EuropeanDigitalCredential | Range: Concept
+creditPoint | http://data.europa.eu/snb/model/elm/creditPoint | Domain: LearningAchievementSpecification | Range: CreditPoint
+creditReceived | http://data.europa.eu/snb/model/elm/creditReceived
+defaultLanguage | http://data.europa.eu/snb/model/elm/defaultLanguage | Range: Concept
+directedBy | http://data.europa.eu/snb/model/elm/directedBy | Range: Agent
+displayDetail | http://data.europa.eu/snb/model/elm/displayDetail | Domain: IndividualDisplay | Range: DisplayDetail
+displayParameter | http://data.europa.eu/snb/model/elm/displayParameter | Domain: EuropeanDigitalCredential | Range: DisplayParameter
+educationLevel | http://data.europa.eu/snb/model/elm/educationLevel | Range: Concept
+educationSubject | http://data.europa.eu/snb/model/elm/educationSubject | Domain: LearningAchievementSpecification | Range: Concept
+educationalSystemNote | http://data.europa.eu/snb/model/elm/educationalSystemNote | Range: Concept
+eidasLegalIdentifier | http://data.europa.eu/snb/model/elm/eidasLegalIdentifier | Domain: Organisation | Range: LegalIdentifier
+emailAddress | http://data.europa.eu/snb/model/elm/emailAddress | Domain: ContactPoint | Range: Mailbox
+embeddedEvidence | http://data.europa.eu/snb/model/elm/embeddedEvidence | Range: MediaObject
+entitledBy | http://data.europa.eu/snb/model/elm/entitledBy
+entitlementStatus | http://data.europa.eu/snb/model/elm/entitlementStatus | Domain: LearningEntitlementSpecification | Range: Concept
+entitlesTo | http://data.europa.eu/snb/model/elm/entitlesTo
+entryRequirement | http://data.europa.eu/snb/model/elm/entryRequirement | Domain: LearningAchievementSpecification | Range: Note
+evidenceTarget | http://data.europa.eu/snb/model/elm/evidenceTarget | Range: Agent
+framework | http://data.europa.eu/snb/model/elm/framework
+fullAddress | http://data.europa.eu/snb/model/elm/fullAddress | Range: Note
+gender | http://data.europa.eu/snb/model/elm/gender | Domain: Person | Range: Concept
+generalisationOf | http://data.europa.eu/snb/model/elm/generalisationOf | Domain: Specification | Range: Specification
+gradeStatus | http://data.europa.eu/snb/model/elm/gradeStatus | Domain: LearningAssessment | Range: Concept
+gradingScheme | http://data.europa.eu/snb/model/elm/gradingScheme | Domain: LearningAssessmentSpecification | Range: GradingScheme
+grant | http://data.europa.eu/snb/model/elm/grant | Domain: LearningOpportunity | Range: Grant
+groupMemberOf | http://data.europa.eu/snb/model/elm/groupMemberOf | Domain: Person | Range: Group
+hasClaim | http://data.europa.eu/snb/model/elm/hasClaim | Domain: Person | Range: Claim
+hasCredential | http://data.europa.eu/snb/model/elm/hasCredential | Domain: Person | Range: EuropeanDigitalCredential
+hasPart | http://data.europa.eu/snb/model/elm/hasPart
+idVerification | http://data.europa.eu/snb/model/elm/idVerification | Domain: LearningAssessment | Range: Concept
+image | http://data.europa.eu/snb/model/elm/image | Range: mediaObject
+individualDisplay | http://data.europa.eu/snb/model/elm/individualDisplay | Domain: DisplayParameter | Range: IndividualDisplay
+influencedBy | http://data.europa.eu/snb/model/elm/influencedBy
+influences | http://data.europa.eu/snb/model/elm/influences
+isPartOf | http://data.europa.eu/snb/model/elm/isPartOf
+label | http://data.europa.eu/snb/model/elm/label | Range: Literal
+landingPage | http://data.europa.eu/snb/model/elm/landingPage | Domain: Accreditation | Range: WebResource
+learningAchievementSpecification | http://data.europa.eu/snb/model/elm/learningAchievementSpecification | Range: LearningAchievementSpecification
+learningActivitySpecification | http://data.europa.eu/snb/model/elm/learningActivitySpecification | Range: LearningActivitySpecification
+learningOpportunity | http://data.europa.eu/snb/model/elm/learningOpportunity | Range: LearningOpportunity
+learningOutcome | http://data.europa.eu/snb/model/elm/learningOutcome | Domain: LearningAchievementSpecification | Range: LearningOutcome
+learningOutcomeSummary | http://data.europa.eu/snb/model/elm/learningOutcomeSummary | Domain: LearningAchievementSpecification | Range: Note
+learningSchedule | http://data.europa.eu/snb/model/elm/learningSchedule | Domain: LearningOpportunity | Range: Concept
+learningSetting | http://data.europa.eu/snb/model/elm/learningSetting | Domain: LearningAchievementSpecification | Range: Concept
+limitAbstractProgramme | http://data.europa.eu/snb/model/elm/limitAbstractProgramme | Domain: Accreditation | Range: Concept
+limitCredentialType | http://data.europa.eu/snb/model/elm/limitCredentialType | Domain: Accreditation | Range: Concept
+limitEQFLevel | http://data.europa.eu/snb/model/elm/limitEQFLevel | Domain: Accreditation | Range: Concept
+limitField | http://data.europa.eu/snb/model/elm/limitField | Domain: Accreditation | Range: Concept
+limitJurisdiction | http://data.europa.eu/snb/model/elm/limitJurisdiction | Domain: Accreditation, LearningEntitlementSpecification | Range: Concept
+limitNationalOccupation | http://data.europa.eu/snb/model/elm/limitNationalOccupation | Domain: LearningEntitlementSpecification | Range: Concept
+limitOccupation | http://data.europa.eu/snb/model/elm/limitOccupation | Domain: LearningEntitlementSpecification | Range: Concept
+limitOrganisation | http://data.europa.eu/snb/model/elm/limitOrganisation | Domain: LearningEntitlementSpecification | Range: Organisation
+limitQualification | http://data.europa.eu/snb/model/elm/limitQualification | Domain: Accreditation | Range: Qualification
+location | http://data.europa.eu/snb/model/elm/location | Range: Location
+logo | http://data.europa.eu/snb/model/elm/logo | Domain: Organisation | Range: MediaObject
+maxScore | http://data.europa.eu/snb/model/elm/maxScore | Domain: ResultCategory | Range: string
+minScore | http://data.europa.eu/snb/model/elm/minScore | Domain: ResultCategory | Range: string
+mode | http://data.europa.eu/snb/model/elm/mode | Range: Concept
+nationalId | http://data.europa.eu/snb/model/elm/nationalId | Domain: Person | Range: LegalIdentifier
+noteFormat | http://data.europa.eu/snb/model/elm/noteFormat | Domain: Note
+organisation | http://data.europa.eu/snb/model/elm/organisation | Domain: Accreditation | Range: Organisation
+phone | http://data.europa.eu/snb/model/elm/phone | Domain: ContactPoint | Range: Phone
+priceDetail | http://data.europa.eu/snb/model/elm/priceDetail | Domain: LearningOpportunity | Range: PriceDetail
+primaryLanguage | http://data.europa.eu/snb/model/elm/primaryLanguage
+provenBy | http://data.europa.eu/snb/model/elm/provenBy
+proves | http://data.europa.eu/snb/model/elm/proves
+providedBy | http://data.europa.eu/snb/model/elm/providedBy
+qualificationCode | http://data.europa.eu/snb/model/elm/qualificationCode | Domain: Qualification | Range: Concept
+relatedESCOSkill | http://data.europa.eu/snb/model/elm/relatedESCOSkill | Range: Concept
+relatedSkill | http://data.europa.eu/snb/model/elm/relatedSkill | Range: Concept
+report | http://data.europa.eu/snb/model/elm/report | Domain: Accreditation | Range: WebResource
+resultCategory | http://data.europa.eu/snb/model/elm/resultCategory | Range: ResultCategory
+resultDistribution | http://data.europa.eu/snb/model/elm/resultDistribution | Domain: LearningAssessment | Range: ResultDistribution
+reusabilityLevel | http://data.europa.eu/snb/model/elm/reusabilityLevel | Range: Concept
+scheduleInformation | http://data.europa.eu/snb/model/elm/scheduleInformation | Domain: LearningOpportunity | Range: Note
+score | http://data.europa.eu/snb/model/elm/score | Range: string
+shortenedGrading | http://data.europa.eu/snb/model/elm/shortenedGrading | Domain: LearningAssessment | Range: ShortenedGrading
+spatialCode | http://data.europa.eu/snb/model/elm/spatialCode | Range: Concept
+specialisationOf | http://data.europa.eu/snb/model/elm/specialisationOf | Domain: Specification | Range: Specification
+specifiedBy | http://data.europa.eu/snb/model/elm/specifiedBy | Domain: Claim | Range: Specification
+status | http://data.europa.eu/snb/model/elm/status
+subject | http://data.europa.eu/snb/model/elm/subject | Domain: VerificationCheck | Range: EuropeanDigitalCredential
+supplementaryDocument | http://data.europa.eu/snb/model/elm/supplementaryDocument | Range: WebResource
+targetGroup | http://data.europa.eu/snb/model/elm/targetGroup | Domain: LearningAchievementSpecification | Range: Concept
+taxIdentifier | http://data.europa.eu/snb/model/elm/taxIdentifier | Domain: Organisation | Range: LegalIdentifier
+unit | http://data.europa.eu/snb/model/elm/unit | Domain: Amount | Range: Concept
+used | http://data.europa.eu/snb/model/elm/used | Range: LearningAssessment
+vatIdentifier | http://data.europa.eu/snb/model/elm/vatIdentifier | Domain: Organisation | Range: LegalIdentifier
+verifiableCredential | http://data.europa.eu/snb/model/elm/verifiableCredential | Domain: EuropeanDigitalPresentation | Range: EuropeanDigitalCredential
+verificationCheck | http://data.europa.eu/snb/model/elm/verificationCheck | Domain: EuropeanDigitalPresentation | Range: VerificationCheck
+verificationStatus | http://data.europa.eu/snb/model/elm/verificationStatus | Domain: VerificationCheck | Range: Concept
+
+DATATYPE PROPERTIES
+applicationDeadline | http://data.europa.eu/snb/model/elm/applicationDeadline | Range: dateTime
+areaDialing | http://data.europa.eu/snb/model/elm/areaDialing | Domain: Phone | Range: string
+awardingDate | http://data.europa.eu/snb/model/elm/awardingDate | Range: dateTime
+category | http://data.europa.eu/snb/model/elm/category | Range: string
+contactHour | http://data.europa.eu/snb/model/elm/contactHour | Range: string
+content | http://data.europa.eu/snb/model/elm/content | Domain: MediaObject | Range: string
+contentSize | http://data.europa.eu/snb/model/elm/contentSize | Domain: MediaObject | Range: integer
+contentUrl | http://data.europa.eu/snb/model/elm/contentUrl | Range: anyURI
+count | http://data.europa.eu/snb/model/elm/count | Domain: ResultCategory | Range: positiveInteger
+countryDialing | http://data.europa.eu/snb/model/elm/countryDialing | Domain: Phone | Range: string
+dateOfBirth | http://data.europa.eu/snb/model/elm/dateOfBirth | Domain: Person | Range: dateTime
+descriptionHtml | http://data.europa.eu/snb/model/elm/descriptionHtml | Range: HTML
+dialNumber | http://data.europa.eu/snb/model/elm/dialNumber | Domain: Phone | Range: string
+duration | http://data.europa.eu/snb/model/elm/duration | Range: duration
+endDate | http://data.europa.eu/snb/model/elm/endDate | Domain: PeriodOfTime | Range: dateTime
+evidenceStatement | http://data.europa.eu/snb/model/elm/evidenceStatement | Range: string
+expiryDate | http://data.europa.eu/snb/model/elm/expiryDate | Range: dateTime
+geographicName | http://data.europa.eu/snb/model/elm/geographicName | Domain: Location | Range: Literal
+grade | http://data.europa.eu/snb/model/elm/grade | Domain: LearningAssessment | Range: string
+isPartialQualification | http://data.europa.eu/snb/model/elm/isPartialQualification | Domain: Qualification | Range: boolean
+levelOfCompletion | http://data.europa.eu/snb/model/elm/levelOfCompletion | Range: positiveInteger
+maximumDuration | http://data.europa.eu/snb/model/elm/maximumDuration | Domain: LearningAchievementSpecification | Range: duration
+noteLiteral | http://data.europa.eu/snb/model/elm/noteLiteral | Domain: Note
+page | http://data.europa.eu/snb/model/elm/page | Range: positiveInteger
+percentageEqual | http://data.europa.eu/snb/model/elm/percentageEqual | Domain: ShortenedGrading | Range: integer
+percentageHigher | http://data.europa.eu/snb/model/elm/percentageHigher | Domain: ShortenedGrading | Range: integer
+percentageLower | http://data.europa.eu/snb/model/elm/percentageLower | Domain: ShortenedGrading | Range: integer
+phoneNumber | http://data.europa.eu/snb/model/elm/phoneNumber | Domain: Phone | Range: string
+placeOfBirth | http://data.europa.eu/snb/model/elm/placeOfBirth | Domain: Person | Range: Location
+point | http://data.europa.eu/snb/model/elm/point
+reviewDate | http://data.europa.eu/snb/model/elm/reviewDate | Domain: Accreditation | Range: dateTime
+schemeId | http://data.europa.eu/snb/model/elm/schemeId
+schemeName | http://data.europa.eu/snb/model/elm/schemeName | Range: string
+schemeVersion | http://data.europa.eu/snb/model/elm/schemeVersion | Range: string
+startDate | http://data.europa.eu/snb/model/elm/startDate | Domain: PeriodOfTime | Range: dateTime
+summaryDisplay | http://data.europa.eu/snb/model/elm/summaryDisplay | Range: string
+value | http://data.europa.eu/snb/model/elm/value
+volumeOfLearning | http://data.europa.eu/snb/model/elm/volumeOfLearning | Range: duration
+workload | http://data.europa.eu/snb/model/elm/workload | Range: duration
+
+OTHER RDF PROPERTIES
+decision | http://data.europa.eu/snb/model/elm/decision | Domain: Accreditation | Range: string
+
+======================================================================
+ELM EXTERNAL
+======================================================================
+File: ELM-external.ttl
+Triples: 41
+Named classes: 0
+Object properties: 0
+Datatype properties: 0
+Other RDF properties: 0
+
+Ontology imports:
+None declared
+
+CLASSES
+
+OBJECT PROPERTIES
+
+DATATYPE PROPERTIES
+
+OTHER RDF PROPERTIES

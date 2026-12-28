@@ -1,0 +1,31 @@
+isced_code,field_name,parent_code,level
+01,Education,,broad
+02,Arts and humanities,,broad
+03,"Social sciences, journalism and information",,broad
+04,"Business, administration and law",,broad
+06,Information and Communication Technologies,,broad
+07,"Engineering, manufacturing and construction",,broad
+08,"Agriculture, forestry, fisheries and veterinary",,broad
+09,Health and welfare,,broad
+10,Services,,broad
+011,Education,01,narrow
+021,Arts,02,narrow
+032,Journalism and information,03,narrow
+041,Business and administration,04,narrow
+061,Information and Communication Technologies,06,narrow
+071,Engineering and engineering trades,07,narrow
+081,Agriculture,08,narrow
+084,Veterinary,08,narrow
+091,Health,09,narrow
+092,Welfare,09,narrow
+101,Personal services,10,narrow
+0211,Audio-visual techniques and media production,021,detailed
+0321,Journalism and reporting,032,detailed
+0413,Management and administration,041,detailed
+0414,Marketing and advertising,041,detailed
+0811,Crop and livestock production,081,detailed
+0841,Veterinary,084,detailed
+0911,Dental studies,091,detailed
+0913,Nursing and midwifery,091,detailed
+0923,Social work and counselling,092,detailed
+1015,"Travel, tourism and leisure",101,detailed
