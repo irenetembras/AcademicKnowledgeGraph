@@ -1,0 +1,99 @@
+@prefix aiiso: <http://purl.org/vocab/aiiso/schema#> .
+@prefix elm: <http://data.europa.eu/snb/model/elm/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+elm:ISCEDFCode a owl:ObjectProperty ;
+    rdfs:label "thematic area"@en ;
+    rdfs:comment "Thematic Area according to the ISCED-F 2013 Classification	."@en ;
+    rdfs:domain elm:LearningAchievementSpecification ;
+    rdfs:range skos:Concept .
+
+elm:Person a owl:Class ;
+    rdfs:label "Person"@en ;
+    rdfs:comment "A human being."@en ;
+    rdfs:subClassOf elm:Agent .
+
+aiiso:Programme a owl:Class ;
+    rdfs:label "Programme"@en ;
+    rdfs:comment "A Programme is a KnowledgeGrouping that represents a cohesive collection of educational material referred to by the owning organization as a programme."^^xsd:string ;
+    rdfs:subClassOf aiiso:KnowledgeGrouping .
+
+aiiso:code a owl:DatatypeProperty ;
+    rdfs:label "code"@en ;
+    rdfs:comment "The code used by an Institution to refer to a KnowledgeGrouping or Organization."^^xsd:string ;
+    rdfs:range xsd:string .
+
+aiiso:name a owl:DatatypeProperty ;
+    rdfs:label "name"@en ;
+    rdfs:comment "Deprecated in favour of foaf:name. The name given to a KnowledgeGrouping or Organization."^^xsd:string ;
+    rdfs:range xsd:string .
+
+skos:broader a owl:ObjectProperty ;
+    rdfs:label "has broader"@en ;
+    rdfs:comment "Broader concepts are typically rendered as parents in a concept hierarchy (tree)."@en ;
+    rdfs:subPropertyOf skos:broaderTransitive .
+
+skos:notation a owl:DatatypeProperty ;
+    rdfs:label "notation"@en .
+
+skos:prefLabel a owl:AnnotationProperty ;
+    rdfs:label "preferred label"@en ;
+    rdfs:comment "A resource has no more than one value of skos:prefLabel per language tag, and no more than one value of skos:prefLabel without language tag."@en,
+        "The range of skos:prefLabel is the class of RDF plain literals."@en,
+        """skos:prefLabel, skos:altLabel and skos:hiddenLabel are pairwise
+      disjoint properties."""@en .
+
+elm:Agent a owl:Class ;
+    rdfs:label "Agent"@en ;
+    rdfs:comment "An entity that is able to carry out actions."@en .
+
+elm:LearningAchievementSpecification a owl:Class ;
+    rdfs:label "Learning Achievement Specification"@en ;
+    rdfs:comment "A description of what a person may learn using the opportunity, expressed as learning outcomes. A specification of learning achievement."@en ;
+    rdfs:subClassOf elm:Specification .
+
+elm:Specification a owl:Class ;
+    rdfs:label "Specification"@en ;
+    rdfs:comment "A specification. The superclass of all learning specifications."@en .
+
+aiiso:KnowledgeGrouping a owl:Class ;
+    rdfs:label "KnowledgeGrouping"@en ;
+    rdfs:comment "A KnowledgeGrouping represents a collection of resources, learning objectives, timetables, and other materials. The more specific subclasses of Subject, Programme, Course and Module are preferred."^^xsd:string .
+
+skos:broaderTransitive a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "has broader transitive"@en ;
+    rdfs:subPropertyOf skos:semanticRelation .
+
+skos:hasTopConcept a owl:ObjectProperty ;
+    rdfs:label "has top concept"@en ;
+    rdfs:domain skos:ConceptScheme ;
+    rdfs:range skos:Concept ;
+    owl:inverseOf skos:topConceptOf .
+
+skos:inScheme a owl:ObjectProperty ;
+    rdfs:label "is in scheme"@en ;
+    rdfs:range skos:ConceptScheme .
+
+skos:semanticRelation a owl:ObjectProperty ;
+    rdfs:label "is in semantic relation with"@en ;
+    rdfs:domain skos:Concept ;
+    rdfs:range skos:Concept .
+
+skos:topConceptOf a owl:ObjectProperty ;
+    rdfs:label "is top concept in scheme"@en ;
+    rdfs:domain skos:Concept ;
+    rdfs:range skos:ConceptScheme ;
+    rdfs:subPropertyOf skos:inScheme ;
+    owl:inverseOf skos:hasTopConcept .
+
+skos:ConceptScheme a owl:Class ;
+    rdfs:label "Concept Scheme"@en ;
+    owl:disjointWith skos:Concept .
+
+skos:Concept a owl:Class ;
+    rdfs:label "Concept"@en .
+
