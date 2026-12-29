@@ -1,0 +1,59 @@
+dataset,model,best_parameters,frequency
+D0,DecisionTree,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": 4, ""classifier__min_samples_leaf"": 15}",4
+D0,DecisionTree,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": 8, ""classifier__min_samples_leaf"": 15}",4
+D0,DecisionTree,"{""classifier__class_weight"": null, ""classifier__max_depth"": null, ""classifier__min_samples_leaf"": 15}",3
+D0,DecisionTree,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": 4, ""classifier__min_samples_leaf"": 5}",1
+D0,DecisionTree,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": 8, ""classifier__min_samples_leaf"": 5}",1
+D0,DecisionTree,"{""classifier__class_weight"": null, ""classifier__max_depth"": 8, ""classifier__min_samples_leaf"": 15}",1
+D0,DecisionTree,"{""classifier__class_weight"": null, ""classifier__max_depth"": 8, ""classifier__min_samples_leaf"": 5}",1
+D0,Dummy,{},15
+D0,LogisticRegression,"{""classifier__C"": 0.1, ""classifier__class_weight"": ""balanced""}",13
+D0,LogisticRegression,"{""classifier__C"": 1.0, ""classifier__class_weight"": ""balanced""}",2
+D0,RandomForest,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": null, ""classifier__min_samples_leaf"": 2}",13
+D0,RandomForest,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": 8, ""classifier__min_samples_leaf"": 2}",1
+D0,RandomForest,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": null, ""classifier__min_samples_leaf"": 8}",1
+D0,SVM,"{""classifier__C"": 10.0, ""classifier__class_weight"": ""balanced"", ""classifier__gamma"": 0.01}",13
+D0,SVM,"{""classifier__C"": 1.0, ""classifier__class_weight"": ""balanced"", ""classifier__gamma"": ""scale""}",2
+D1,DecisionTree,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": 4, ""classifier__min_samples_leaf"": 15}",5
+D1,DecisionTree,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": 8, ""classifier__min_samples_leaf"": 15}",3
+D1,DecisionTree,"{""classifier__class_weight"": null, ""classifier__max_depth"": null, ""classifier__min_samples_leaf"": 15}",3
+D1,DecisionTree,"{""classifier__class_weight"": null, ""classifier__max_depth"": 8, ""classifier__min_samples_leaf"": 15}",2
+D1,DecisionTree,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": 4, ""classifier__min_samples_leaf"": 5}",1
+D1,DecisionTree,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": 8, ""classifier__min_samples_leaf"": 5}",1
+D1,Dummy,{},15
+D1,LogisticRegression,"{""classifier__C"": 0.1, ""classifier__class_weight"": ""balanced""}",13
+D1,LogisticRegression,"{""classifier__C"": 1.0, ""classifier__class_weight"": ""balanced""}",2
+D1,RandomForest,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": null, ""classifier__min_samples_leaf"": 2}",10
+D1,RandomForest,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": 8, ""classifier__min_samples_leaf"": 2}",5
+D1,SVM,"{""classifier__C"": 10.0, ""classifier__class_weight"": ""balanced"", ""classifier__gamma"": 0.01}",13
+D1,SVM,"{""classifier__C"": 1.0, ""classifier__class_weight"": ""balanced"", ""classifier__gamma"": ""scale""}",2
+D2,DecisionTree,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": 4, ""classifier__min_samples_leaf"": 15}",6
+D2,DecisionTree,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": 4, ""classifier__min_samples_leaf"": 5}",4
+D2,DecisionTree,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": 8, ""classifier__min_samples_leaf"": 5}",2
+D2,DecisionTree,"{""classifier__class_weight"": null, ""classifier__max_depth"": 8, ""classifier__min_samples_leaf"": 15}",2
+D2,DecisionTree,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": 8, ""classifier__min_samples_leaf"": 15}",1
+D2,Dummy,{},15
+D2,LogisticRegression,"{""classifier__C"": 0.1, ""classifier__class_weight"": ""balanced""}",13
+D2,LogisticRegression,"{""classifier__C"": 1.0, ""classifier__class_weight"": ""balanced""}",2
+D2,RandomForest,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": null, ""classifier__min_samples_leaf"": 2}",7
+D2,RandomForest,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": null, ""classifier__min_samples_leaf"": 8}",5
+D2,RandomForest,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": 8, ""classifier__min_samples_leaf"": 2}",3
+D2,SVM,"{""classifier__C"": 1.0, ""classifier__class_weight"": ""balanced"", ""classifier__gamma"": ""scale""}",12
+D2,SVM,"{""classifier__C"": 10.0, ""classifier__class_weight"": ""balanced"", ""classifier__gamma"": 0.01}",2
+D2,SVM,"{""classifier__C"": 1.0, ""classifier__class_weight"": ""balanced"", ""classifier__gamma"": 0.01}",1
+D3,DecisionTree,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": 4, ""classifier__min_samples_leaf"": 15}",5
+D3,DecisionTree,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": 8, ""classifier__min_samples_leaf"": 5}",5
+D3,DecisionTree,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": 8, ""classifier__min_samples_leaf"": 15}",4
+D3,DecisionTree,"{""classifier__class_weight"": null, ""classifier__max_depth"": null, ""classifier__min_samples_leaf"": 5}",1
+D3,Dummy,{},15
+D3,LogisticRegression,"{""classifier__C"": 0.1, ""classifier__class_weight"": ""balanced""}",9
+D3,LogisticRegression,"{""classifier__C"": 10.0, ""classifier__class_weight"": ""balanced""}",4
+D3,LogisticRegression,"{""classifier__C"": 1.0, ""classifier__class_weight"": ""balanced""}",2
+D3,RandomForest,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": 8, ""classifier__min_samples_leaf"": 8}",6
+D3,RandomForest,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": 8, ""classifier__min_samples_leaf"": 2}",5
+D3,RandomForest,"{""classifier__class_weight"": ""balanced"", ""classifier__max_depth"": null, ""classifier__min_samples_leaf"": 8}",3
+D3,RandomForest,"{""classifier__class_weight"": null, ""classifier__max_depth"": null, ""classifier__min_samples_leaf"": 2}",1
+D3,SVM,"{""classifier__C"": 1.0, ""classifier__class_weight"": ""balanced"", ""classifier__gamma"": 0.01}",8
+D3,SVM,"{""classifier__C"": 0.1, ""classifier__class_weight"": ""balanced"", ""classifier__gamma"": ""scale""}",5
+D3,SVM,"{""classifier__C"": 1.0, ""classifier__class_weight"": ""balanced"", ""classifier__gamma"": ""scale""}",1
+D3,SVM,"{""classifier__C"": 10.0, ""classifier__class_weight"": ""balanced"", ""classifier__gamma"": ""scale""}",1
