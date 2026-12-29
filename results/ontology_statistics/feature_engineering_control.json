@@ -1,0 +1,12 @@
+{
+    "students": 4424,
+    "original_predictors": 30,
+    "semantic_predictors": 19,
+    "total_predictors": 49,
+    "semantic_feature_cells_compared": 84056,
+    "undefined_ratios": 180,
+    "numerical_relative_tolerance": 1e-08,
+    "numerical_absolute_tolerance": 1e-10,
+    "equivalence_validated": true,
+    "control_dataset": "D2_python_features.csv"
+}

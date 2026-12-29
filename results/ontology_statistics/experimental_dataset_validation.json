@@ -1,0 +1,60 @@
+{
+    "students": 4424,
+    "datasets_validated": 4,
+    "target_distribution": {
+        "Graduate": 2209,
+        "Dropout": 1421,
+        "Enrolled": 794
+    },
+    "original_feature_preservation": true,
+    "dataset_relationships_validated": true,
+    "undefined_ratio_policy_validated": true,
+    "binary_feature_encoding_validated": true,
+    "validation_passed": true,
+    "datasets": {
+        "D0": {
+            "students": 4424,
+            "predictors": 30,
+            "categorical_features": 17,
+            "numerical_features": 13,
+            "missing_values": {},
+            "target_alignment": true,
+            "metadata_validation": true,
+            "feature_exclusion_validation": true
+        },
+        "D1": {
+            "students": 4424,
+            "predictors": 31,
+            "categorical_features": 18,
+            "numerical_features": 13,
+            "missing_values": {},
+            "target_alignment": true,
+            "metadata_validation": true,
+            "feature_exclusion_validation": true
+        },
+        "D2": {
+            "students": 4424,
+            "predictors": 49,
+            "categorical_features": 20,
+            "numerical_features": 29,
+            "missing_values": {
+                "kg_approval_ratio": 180
+            },
+            "target_alignment": true,
+            "metadata_validation": true,
+            "feature_exclusion_validation": true
+        },
+        "D3": {
+            "students": 4424,
+            "predictors": 19,
+            "categorical_features": 3,
+            "numerical_features": 16,
+            "missing_values": {
+                "kg_approval_ratio": 180
+            },
+            "target_alignment": true,
+            "metadata_validation": true,
+            "feature_exclusion_validation": true
+        }
+    }
+}
