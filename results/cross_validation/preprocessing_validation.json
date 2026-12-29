@@ -1,0 +1,168 @@
+{
+    "training_students": 2359,
+    "validation_students": 1180,
+    "configurations_validated": 20,
+    "passed_configurations": 20,
+    "results": [
+        {
+            "dataset": "D0",
+            "model": "Dummy",
+            "original_predictors": 30,
+            "transformed_predictors": 215,
+            "scaled_numerical_features": false,
+            "passed": true
+        },
+        {
+            "dataset": "D0",
+            "model": "LogisticRegression",
+            "original_predictors": 30,
+            "transformed_predictors": 215,
+            "scaled_numerical_features": true,
+            "passed": true
+        },
+        {
+            "dataset": "D0",
+            "model": "DecisionTree",
+            "original_predictors": 30,
+            "transformed_predictors": 215,
+            "scaled_numerical_features": false,
+            "passed": true
+        },
+        {
+            "dataset": "D0",
+            "model": "RandomForest",
+            "original_predictors": 30,
+            "transformed_predictors": 215,
+            "scaled_numerical_features": false,
+            "passed": true
+        },
+        {
+            "dataset": "D0",
+            "model": "SVM",
+            "original_predictors": 30,
+            "transformed_predictors": 215,
+            "scaled_numerical_features": true,
+            "passed": true
+        },
+        {
+            "dataset": "D1",
+            "model": "Dummy",
+            "original_predictors": 31,
+            "transformed_predictors": 229,
+            "scaled_numerical_features": false,
+            "passed": true
+        },
+        {
+            "dataset": "D1",
+            "model": "LogisticRegression",
+            "original_predictors": 31,
+            "transformed_predictors": 229,
+            "scaled_numerical_features": true,
+            "passed": true
+        },
+        {
+            "dataset": "D1",
+            "model": "DecisionTree",
+            "original_predictors": 31,
+            "transformed_predictors": 229,
+            "scaled_numerical_features": false,
+            "passed": true
+        },
+        {
+            "dataset": "D1",
+            "model": "RandomForest",
+            "original_predictors": 31,
+            "transformed_predictors": 229,
+            "scaled_numerical_features": false,
+            "passed": true
+        },
+        {
+            "dataset": "D1",
+            "model": "SVM",
+            "original_predictors": 31,
+            "transformed_predictors": 229,
+            "scaled_numerical_features": true,
+            "passed": true
+        },
+        {
+            "dataset": "D2",
+            "model": "Dummy",
+            "original_predictors": 49,
+            "transformed_predictors": 265,
+            "scaled_numerical_features": false,
+            "passed": true
+        },
+        {
+            "dataset": "D2",
+            "model": "LogisticRegression",
+            "original_predictors": 49,
+            "transformed_predictors": 265,
+            "scaled_numerical_features": true,
+            "passed": true
+        },
+        {
+            "dataset": "D2",
+            "model": "DecisionTree",
+            "original_predictors": 49,
+            "transformed_predictors": 265,
+            "scaled_numerical_features": false,
+            "passed": true
+        },
+        {
+            "dataset": "D2",
+            "model": "RandomForest",
+            "original_predictors": 49,
+            "transformed_predictors": 265,
+            "scaled_numerical_features": false,
+            "passed": true
+        },
+        {
+            "dataset": "D2",
+            "model": "SVM",
+            "original_predictors": 49,
+            "transformed_predictors": 265,
+            "scaled_numerical_features": true,
+            "passed": true
+        },
+        {
+            "dataset": "D3",
+            "model": "Dummy",
+            "original_predictors": 19,
+            "transformed_predictors": 50,
+            "scaled_numerical_features": false,
+            "passed": true
+        },
+        {
+            "dataset": "D3",
+            "model": "LogisticRegression",
+            "original_predictors": 19,
+            "transformed_predictors": 50,
+            "scaled_numerical_features": true,
+            "passed": true
+        },
+        {
+            "dataset": "D3",
+            "model": "DecisionTree",
+            "original_predictors": 19,
+            "transformed_predictors": 50,
+            "scaled_numerical_features": false,
+            "passed": true
+        },
+        {
+            "dataset": "D3",
+            "model": "RandomForest",
+            "original_predictors": 19,
+            "transformed_predictors": 50,
+            "scaled_numerical_features": false,
+            "passed": true
+        },
+        {
+            "dataset": "D3",
+            "model": "SVM",
+            "original_predictors": 19,
+            "transformed_predictors": 50,
+            "scaled_numerical_features": true,
+            "passed": true
+        }
+    ]
+}

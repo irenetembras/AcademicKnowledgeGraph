@@ -1,0 +1,409 @@
+{
+    "datasets": [
+        "D0",
+        "D1",
+        "D2",
+        "D3"
+    ],
+    "models": [
+        "Dummy",
+        "LogisticRegression",
+        "DecisionTree",
+        "RandomForest",
+        "SVM"
+    ],
+    "training_students": 2359,
+    "validation_students": 1180,
+    "hyperparameter_configurations": {
+        "Dummy": 1,
+        "LogisticRegression": 6,
+        "DecisionTree": 12,
+        "RandomForest": 8,
+        "SVM": 12
+    },
+    "total_candidates": 39,
+    "configurations_validated": 20,
+    "passed_configurations": 20,
+    "results": [
+        {
+            "dataset": "D0",
+            "model": "Dummy",
+            "tested_parameters": {},
+            "hyperparameter_candidates": 1,
+            "fit_seconds": 0.30600810004398227,
+            "prediction_seconds": 0.011166400043293834,
+            "metrics": {
+                "accuracy": 0.5,
+                "balanced_accuracy": 0.3333333333333333,
+                "macro_f1": 0.2222222222222222,
+                "macro_precision": 0.16666666666666666,
+                "macro_recall": 0.3333333333333333
+            },
+            "passed": true
+        },
+        {
+            "dataset": "D0",
+            "model": "LogisticRegression",
+            "tested_parameters": {
+                "classifier__C": 0.1,
+                "classifier__class_weight": null
+            },
+            "hyperparameter_candidates": 6,
+            "fit_seconds": 0.1293157001491636,
+            "prediction_seconds": 0.01172219985164702,
+            "metrics": {
+                "accuracy": 0.7466101694915255,
+                "balanced_accuracy": 0.6474798774287102,
+                "macro_f1": 0.6532403675350905,
+                "macro_precision": 0.6909453759358852,
+                "macro_recall": 0.6474798774287102
+            },
+            "passed": true
+        },
+        {
+            "dataset": "D0",
+            "model": "DecisionTree",
+            "tested_parameters": {
+                "classifier__class_weight": null,
+                "classifier__max_depth": 4,
+                "classifier__min_samples_leaf": 5
+            },
+            "hyperparameter_candidates": 12,
+            "fit_seconds": 0.0442246999591589,
+            "prediction_seconds": 0.013435200089588761,
+            "metrics": {
+                "accuracy": 0.7059322033898305,
+                "balanced_accuracy": 0.5968751991670657,
+                "macro_f1": 0.590449238211863,
+                "macro_precision": 0.6265821391736242,
+                "macro_recall": 0.5968751991670657
+            },
+            "passed": true
+        },
+        {
+            "dataset": "D0",
+            "model": "RandomForest",
+            "tested_parameters": {
+                "classifier__class_weight": null,
+                "classifier__max_depth": 8,
+                "classifier__min_samples_leaf": 2
+            },
+            "hyperparameter_candidates": 8,
+            "fit_seconds": 0.7479236000217497,
+            "prediction_seconds": 0.05681169987656176,
+            "metrics": {
+                "accuracy": 0.7127118644067797,
+                "balanced_accuracy": 0.5661375379369197,
+                "macro_f1": 0.5196318350976156,
+                "macro_precision": 0.8140495595945244,
+                "macro_recall": 0.5661375379369197
+            },
+            "passed": true
+        },
+        {
+            "dataset": "D0",
+            "model": "SVM",
+            "tested_parameters": {
+                "classifier__C": 0.1,
+                "classifier__class_weight": null,
+                "classifier__gamma": "scale"
+            },
+            "hyperparameter_candidates": 12,
+            "fit_seconds": 0.5547497000079602,
+            "prediction_seconds": 0.20887860003858805,
+            "metrics": {
+                "accuracy": 0.6957627118644067,
+                "balanced_accuracy": 0.5478103608047111,
+                "macro_f1": 0.5040082450899482,
+                "macro_precision": 0.4765878278809313,
+                "macro_recall": 0.5478103608047111
+            },
+            "passed": true
+        },
+        {
+            "dataset": "D1",
+            "model": "Dummy",
+            "tested_parameters": {},
+            "hyperparameter_candidates": 1,
+            "fit_seconds": 0.058860199991613626,
+            "prediction_seconds": 0.019588900031521916,
+            "metrics": {
+                "accuracy": 0.5,
+                "balanced_accuracy": 0.3333333333333333,
+                "macro_f1": 0.2222222222222222,
+                "macro_precision": 0.16666666666666666,
+                "macro_recall": 0.3333333333333333
+            },
+            "passed": true
+        },
+        {
+            "dataset": "D1",
+            "model": "LogisticRegression",
+            "tested_parameters": {
+                "classifier__C": 0.1,
+                "classifier__class_weight": null
+            },
+            "hyperparameter_candidates": 6,
+            "fit_seconds": 0.11075860005803406,
+            "prediction_seconds": 0.012613599887117743,
+            "metrics": {
+                "accuracy": 0.7491525423728813,
+                "balanced_accuracy": 0.6501821479755602,
+                "macro_f1": 0.655692171909984,
+                "macro_precision": 0.6899583951438267,
+                "macro_recall": 0.6501821479755602
+            },
+            "passed": true
+        },
+        {
+            "dataset": "D1",
+            "model": "DecisionTree",
+            "tested_parameters": {
+                "classifier__class_weight": null,
+                "classifier__max_depth": 4,
+                "classifier__min_samples_leaf": 5
+            },
+            "hyperparameter_candidates": 12,
+            "fit_seconds": 0.048855300061404705,
+            "prediction_seconds": 0.019253699807450175,
+            "metrics": {
+                "accuracy": 0.7059322033898305,
+                "balanced_accuracy": 0.5968751991670657,
+                "macro_f1": 0.590449238211863,
+                "macro_precision": 0.6265821391736242,
+                "macro_recall": 0.5968751991670657
+            },
+            "passed": true
+        },
+        {
+            "dataset": "D1",
+            "model": "RandomForest",
+            "tested_parameters": {
+                "classifier__class_weight": null,
+                "classifier__max_depth": 8,
+                "classifier__min_samples_leaf": 2
+            },
+            "hyperparameter_candidates": 8,
+            "fit_seconds": 0.6406664999667555,
+            "prediction_seconds": 0.05571760004386306,
+            "metrics": {
+                "accuracy": 0.7110169491525423,
+                "balanced_accuracy": 0.5653244568978499,
+                "macro_f1": 0.5182590487259225,
+                "macro_precision": 0.8115554772531516,
+                "macro_recall": 0.5653244568978499
+            },
+            "passed": true
+        },
+        {
+            "dataset": "D1",
+            "model": "SVM",
+            "tested_parameters": {
+                "classifier__C": 0.1,
+                "classifier__class_weight": null,
+                "classifier__gamma": "scale"
+            },
+            "hyperparameter_candidates": 12,
+            "fit_seconds": 0.5155056999064982,
+            "prediction_seconds": 0.1892890001181513,
+            "metrics": {
+                "accuracy": 0.6940677966101695,
+                "balanced_accuracy": 0.5457298299106209,
+                "macro_f1": 0.502475700616957,
+                "macro_precision": 0.47644010667929915,
+                "macro_recall": 0.5457298299106209
+            },
+            "passed": true
+        },
+        {
+            "dataset": "D2",
+            "model": "Dummy",
+            "tested_parameters": {},
+            "hyperparameter_candidates": 1,
+            "fit_seconds": 0.08509370009414852,
+            "prediction_seconds": 0.01578789995983243,
+            "metrics": {
+                "accuracy": 0.5,
+                "balanced_accuracy": 0.3333333333333333,
+                "macro_f1": 0.2222222222222222,
+                "macro_precision": 0.16666666666666666,
+                "macro_recall": 0.3333333333333333
+            },
+            "passed": true
+        },
+        {
+            "dataset": "D2",
+            "model": "LogisticRegression",
+            "tested_parameters": {
+                "classifier__C": 0.1,
+                "classifier__class_weight": null
+            },
+            "hyperparameter_candidates": 6,
+            "fit_seconds": 0.12178059993311763,
+            "prediction_seconds": 0.013197200139984488,
+            "metrics": {
+                "accuracy": 0.7457627118644068,
+                "balanced_accuracy": 0.6507977680880357,
+                "macro_f1": 0.6584043502060727,
+                "macro_precision": 0.6874529376602442,
+                "macro_recall": 0.6507977680880357
+            },
+            "passed": true
+        },
+        {
+            "dataset": "D2",
+            "model": "DecisionTree",
+            "tested_parameters": {
+                "classifier__class_weight": null,
+                "classifier__max_depth": 4,
+                "classifier__min_samples_leaf": 5
+            },
+            "hyperparameter_candidates": 12,
+            "fit_seconds": 0.03801370016299188,
+            "prediction_seconds": 0.016489500179886818,
+            "metrics": {
+                "accuracy": 0.7152542372881356,
+                "balanced_accuracy": 0.6224236876406154,
+                "macro_f1": 0.6299015865393941,
+                "macro_precision": 0.6480900669229581,
+                "macro_recall": 0.6224236876406154
+            },
+            "passed": true
+        },
+        {
+            "dataset": "D2",
+            "model": "RandomForest",
+            "tested_parameters": {
+                "classifier__class_weight": null,
+                "classifier__max_depth": 8,
+                "classifier__min_samples_leaf": 2
+            },
+            "hyperparameter_candidates": 8,
+            "fit_seconds": 0.5816112000029534,
+            "prediction_seconds": 0.03718099999241531,
+            "metrics": {
+                "accuracy": 0.7449152542372881,
+                "balanced_accuracy": 0.6171696533971345,
+                "macro_f1": 0.6007131519968318,
+                "macro_precision": 0.7343886490227954,
+                "macro_recall": 0.6171696533971345
+            },
+            "passed": true
+        },
+        {
+            "dataset": "D2",
+            "model": "SVM",
+            "tested_parameters": {
+                "classifier__C": 0.1,
+                "classifier__class_weight": null,
+                "classifier__gamma": "scale"
+            },
+            "hyperparameter_candidates": 12,
+            "fit_seconds": 0.616941099986434,
+            "prediction_seconds": 0.23476759996265173,
+            "metrics": {
+                "accuracy": 0.711864406779661,
+                "balanced_accuracy": 0.5681074658955482,
+                "macro_f1": 0.5175026153326234,
+                "macro_precision": 0.8055447389356446,
+                "macro_recall": 0.5681074658955482
+            },
+            "passed": true
+        },
+        {
+            "dataset": "D3",
+            "model": "Dummy",
+            "tested_parameters": {},
+            "hyperparameter_candidates": 1,
+            "fit_seconds": 0.011376999784260988,
+            "prediction_seconds": 0.005027200095355511,
+            "metrics": {
+                "accuracy": 0.5,
+                "balanced_accuracy": 0.3333333333333333,
+                "macro_f1": 0.2222222222222222,
+                "macro_precision": 0.16666666666666666,
+                "macro_recall": 0.3333333333333333
+            },
+            "passed": true
+        },
+        {
+            "dataset": "D3",
+            "model": "LogisticRegression",
+            "tested_parameters": {
+                "classifier__C": 0.1,
+                "classifier__class_weight": null
+            },
+            "hyperparameter_candidates": 6,
+            "fit_seconds": 0.04101639986038208,
+            "prediction_seconds": 0.005724599817767739,
+            "metrics": {
+                "accuracy": 0.7372881355932204,
+                "balanced_accuracy": 0.6130592399700171,
+                "macro_f1": 0.6034251104469023,
+                "macro_precision": 0.674309554523881,
+                "macro_recall": 0.6130592399700171
+            },
+            "passed": true
+        },
+        {
+            "dataset": "D3",
+            "model": "DecisionTree",
+            "tested_parameters": {
+                "classifier__class_weight": null,
+                "classifier__max_depth": 4,
+                "classifier__min_samples_leaf": 5
+            },
+            "hyperparameter_candidates": 12,
+            "fit_seconds": 0.013904699822887778,
+            "prediction_seconds": 0.006291300058364868,
+            "metrics": {
+                "accuracy": 0.7279661016949153,
+                "balanced_accuracy": 0.6277864071755981,
+                "macro_f1": 0.6396430511020966,
+                "macro_precision": 0.6779809948618359,
+                "macro_recall": 0.6277864071755981
+            },
+            "passed": true
+        },
+        {
+            "dataset": "D3",
+            "model": "RandomForest",
+            "tested_parameters": {
+                "classifier__class_weight": null,
+                "classifier__max_depth": 8,
+                "classifier__min_samples_leaf": 2
+            },
+            "hyperparameter_candidates": 8,
+            "fit_seconds": 0.27364299981854856,
+            "prediction_seconds": 0.023607600014656782,
+            "metrics": {
+                "accuracy": 0.7338983050847457,
+                "balanced_accuracy": 0.6169900434797567,
+                "macro_f1": 0.6072737088293477,
+                "macro_precision": 0.6570248924673495,
+                "macro_recall": 0.6169900434797567
+            },
+            "passed": true
+        },
+        {
+            "dataset": "D3",
+            "model": "SVM",
+            "tested_parameters": {
+                "classifier__C": 0.1,
+                "classifier__class_weight": null,
+                "classifier__gamma": "scale"
+            },
+            "hyperparameter_candidates": 12,
+            "fit_seconds": 0.13861699984408915,
+            "prediction_seconds": 0.18115710001438856,
+            "metrics": {
+                "accuracy": 0.7169491525423729,
+                "balanced_accuracy": 0.5798730012086798,
+                "macro_f1": 0.5426455279662169,
+                "macro_precision": 0.6521931352774469,
+                "macro_recall": 0.5798730012086798
+            },
+            "passed": true
+        }
+    ]
+}
