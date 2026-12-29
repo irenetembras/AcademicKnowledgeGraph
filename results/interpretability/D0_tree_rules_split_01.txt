@@ -1,0 +1,46 @@
+|--- numerical__Curricular units 1st sem (approved) <= 4.500
+|   |--- categorical__Tuition fees up to date_1 <= 0.500
+|   |   |--- numerical__GDP <= 1.905
+|   |   |   |--- numerical__Curricular units 1st sem (enrolled) <= 0.500
+|   |   |   |   |--- truncated branch of depth 3
+|   |   |   |--- numerical__Curricular units 1st sem (enrolled) >  0.500
+|   |   |   |   |--- truncated branch of depth 3
+|   |   |--- numerical__GDP >  1.905
+|   |   |   |--- categorical__Application mode_17 <= 0.500
+|   |   |   |   |--- truncated branch of depth 2
+|   |   |   |--- categorical__Application mode_17 >  0.500
+|   |   |   |   |--- weights: [4.000, 4.000, 0.000] class: Dropout
+|   |--- categorical__Tuition fees up to date_1 >  0.500
+|   |   |--- numerical__Curricular units 1st sem (approved) <= 2.500
+|   |   |   |--- categorical__Course_171 <= 0.500
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- categorical__Course_171 >  0.500
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |--- numerical__Curricular units 1st sem (approved) >  2.500
+|   |   |   |--- numerical__Curricular units 1st sem (enrolled) <= 5.500
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- numerical__Curricular units 1st sem (enrolled) >  5.500
+|   |   |   |   |--- truncated branch of depth 5
+|--- numerical__Curricular units 1st sem (approved) >  4.500
+|   |--- categorical__Tuition fees up to date_1 <= 0.500
+|   |   |--- numerical__GDP <= 1.905
+|   |   |   |--- categorical__Application mode_15 <= 0.500
+|   |   |   |   |--- truncated branch of depth 4
+|   |   |   |--- categorical__Application mode_15 >  0.500
+|   |   |   |   |--- weights: [0.000, 0.000, 5.000] class: Graduate
+|   |   |--- numerical__GDP >  1.905
+|   |   |   |--- categorical__Debtor_1 <= 0.500
+|   |   |   |   |--- truncated branch of depth 4
+|   |   |   |--- categorical__Debtor_1 >  0.500
+|   |   |   |   |--- truncated branch of depth 3
+|   |--- categorical__Tuition fees up to date_1 >  0.500
+|   |   |--- numerical__Curricular units 1st sem (approved) <= 5.500
+|   |   |   |--- numerical__Curricular units 1st sem (enrolled) <= 6.500
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- numerical__Curricular units 1st sem (enrolled) >  6.500
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |--- numerical__Curricular units 1st sem (approved) >  5.500
+|   |   |   |--- numerical__Curricular units 1st sem (grade) <= 12.225
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- numerical__Curricular units 1st sem (grade) >  12.225
+|   |   |   |   |--- truncated branch of depth 5

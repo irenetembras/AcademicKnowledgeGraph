@@ -1,0 +1,43 @@
+|--- binary__kg_HighApprovalRecord <= 0.500
+|   |--- numerical__kg_approval_ratio <= 0.388
+|   |   |--- binary__kg_NoEvaluationRecord <= 0.500
+|   |   |   |--- binary__kg_NoRecordedFinancialObligationStudent <= 0.500
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- binary__kg_NoRecordedFinancialObligationStudent >  0.500
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |--- binary__kg_NoEvaluationRecord >  0.500
+|   |   |   |--- weights: [140.189, 0.000, 0.000] class: Dropout
+|   |--- numerical__kg_approval_ratio >  0.388
+|   |   |--- binary__kg_NoRecordedFinancialObligationStudent <= 0.500
+|   |   |   |--- categorical__kg_isced_broad_06 <= 0.500
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- categorical__kg_isced_broad_06 >  0.500
+|   |   |   |   |--- weights: [5.192, 5.573, 0.000] class: Enrolled
+|   |   |--- binary__kg_NoRecordedFinancialObligationStudent >  0.500
+|   |   |   |--- numerical__kg_approval_ratio <= 0.718
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- numerical__kg_approval_ratio >  0.718
+|   |   |   |   |--- truncated branch of depth 4
+|--- binary__kg_HighApprovalRecord >  0.500
+|   |--- numerical__kg_approval_ratio <= 0.840
+|   |   |--- binary__kg_NoRecordedFinancialObligationStudent <= 0.500
+|   |   |   |--- binary__kg_ScholarshipSupportProfile <= 0.500
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- binary__kg_ScholarshipSupportProfile >  0.500
+|   |   |   |   |--- weights: [1.038, 5.573, 2.002] class: Enrolled
+|   |   |--- binary__kg_NoRecordedFinancialObligationStudent >  0.500
+|   |   |   |--- binary__kg_ScholarshipStudent <= 0.500
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- binary__kg_ScholarshipStudent >  0.500
+|   |   |   |   |--- truncated branch of depth 5
+|   |--- numerical__kg_approval_ratio >  0.840
+|   |   |--- binary__kg_LowPositiveGradeRecord <= 0.500
+|   |   |   |--- binary__kg_NoRecordedFinancialObligationStudent <= 0.500
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- binary__kg_NoRecordedFinancialObligationStudent >  0.500
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |--- binary__kg_LowPositiveGradeRecord >  0.500
+|   |   |   |--- categorical__kg_isced_field_0923 <= 0.500
+|   |   |   |   |--- truncated branch of depth 5
+|   |   |   |--- categorical__kg_isced_field_0923 >  0.500
+|   |   |   |   |--- truncated branch of depth 4

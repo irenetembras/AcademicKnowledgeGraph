@@ -1,0 +1,46 @@
+|--- binary__kg_HighApprovalRecord <= 0.500
+|   |--- categorical__Tuition fees up to date_1 <= 0.500
+|   |   |--- numerical__Age at enrollment <= 18.500
+|   |   |   |--- numerical__Curricular units 1st sem (enrolled) <= 5.500
+|   |   |   |   |--- weights: [11.423, 5.573, 0.667] class: Dropout
+|   |   |   |--- numerical__Curricular units 1st sem (enrolled) >  5.500
+|   |   |   |   |--- weights: [14.538, 0.000, 0.667] class: Dropout
+|   |   |--- numerical__Age at enrollment >  18.500
+|   |   |   |--- categorical__Father's qualification_19 <= 0.500
+|   |   |   |   |--- weights: [245.072, 0.000, 1.334] class: Dropout
+|   |   |   |--- categorical__Father's qualification_19 >  0.500
+|   |   |   |   |--- weights: [47.768, 5.573, 0.000] class: Dropout
+|   |--- categorical__Tuition fees up to date_1 >  0.500
+|   |   |--- numerical__kg_approval_ratio <= 0.388
+|   |   |   |--- numerical__Curricular units 1st sem (evaluations) <= 5.500
+|   |   |   |   |--- weights: [163.035, 13.004, 0.000] class: Dropout
+|   |   |   |--- numerical__Curricular units 1st sem (evaluations) >  5.500
+|   |   |   |   |--- weights: [196.265, 117.038, 3.336] class: Dropout
+|   |   |--- numerical__kg_approval_ratio >  0.388
+|   |   |   |--- numerical__Age at enrollment <= 24.500
+|   |   |   |   |--- weights: [158.881, 332.536, 85.406] class: Enrolled
+|   |   |   |--- numerical__Age at enrollment >  24.500
+|   |   |   |   |--- weights: [90.344, 63.163, 16.014] class: Dropout
+|--- binary__kg_HighApprovalRecord >  0.500
+|   |--- numerical__kg_approval_ratio <= 0.840
+|   |   |--- binary__kg_NoRecordedFinancialObligationStudent <= 0.500
+|   |   |   |--- numerical__GDP <= 1.905
+|   |   |   |   |--- weights: [37.384, 20.435, 6.672] class: Dropout
+|   |   |   |--- numerical__GDP >  1.905
+|   |   |   |   |--- weights: [9.346, 22.293, 2.669] class: Enrolled
+|   |   |--- binary__kg_NoRecordedFinancialObligationStudent >  0.500
+|   |   |   |--- categorical__Scholarship holder_1 <= 0.500
+|   |   |   |   |--- weights: [52.960, 198.778, 91.411] class: Enrolled
+|   |   |   |--- categorical__Scholarship holder_1 >  0.500
+|   |   |   |   |--- weights: [7.269, 18.577, 40.701] class: Graduate
+|   |--- numerical__kg_approval_ratio >  0.840
+|   |   |--- numerical__Curricular units 1st sem (grade) <= 12.130
+|   |   |   |--- categorical__Course_9238 <= 0.500
+|   |   |   |   |--- weights: [38.422, 156.050, 124.105] class: Enrolled
+|   |   |   |--- categorical__Course_9238 >  0.500
+|   |   |   |   |--- weights: [1.038, 3.715, 30.025] class: Graduate
+|   |   |--- numerical__Curricular units 1st sem (grade) >  12.130
+|   |   |   |--- categorical__Tuition fees up to date_1 <= 0.500
+|   |   |   |   |--- weights: [13.500, 26.008, 8.674] class: Enrolled
+|   |   |   |--- categorical__Tuition fees up to date_1 >  0.500
+|   |   |   |   |--- weights: [92.421, 196.921, 767.984] class: Graduate
