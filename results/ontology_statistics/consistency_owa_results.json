@@ -1,0 +1,212 @@
+{
+    "total_tests": 11,
+    "passed_tests": 11,
+    "failed_tests": 0,
+    "original_schema_triples_absent_from_reasoning_schema": [
+        [
+            "<https://example.org/asko#FirstSemesterRecord>",
+            "<http://www.w3.org/2000/01/rdf-schema#label>",
+            "\"FirstSemesterRecord\""
+        ],
+        [
+            "<https://example.org/asko#SemesterRecord>",
+            "<http://www.w3.org/2000/01/rdf-schema#label>",
+            "\"SemesterRecord\""
+        ],
+        [
+            "<https://example.org/asko#Student>",
+            "<http://www.w3.org/2000/01/rdf-schema#label>",
+            "\"Student\""
+        ],
+        [
+            "<https://example.org/asko#enrolledIn>",
+            "<http://www.w3.org/2000/01/rdf-schema#label>",
+            "\"enrolledIn\""
+        ],
+        [
+            "<https://example.org/asko#hasAcademicRecord>",
+            "<http://www.w3.org/2000/01/rdf-schema#label>",
+            "\"hasAcademicRecord\""
+        ],
+        [
+            "<https://example.org/asko#hasAdmissionGrade>",
+            "<http://www.w3.org/2000/01/rdf-schema#label>",
+            "\"hasAdmissionGrade\""
+        ],
+        [
+            "<https://example.org/asko#hasAgeAtEnrollment>",
+            "<http://www.w3.org/2000/01/rdf-schema#label>",
+            "\"hasAgeAtEnrollment\""
+        ],
+        [
+            "<https://example.org/asko#hasAncestorField>",
+            "<http://www.w3.org/2000/01/rdf-schema#label>",
+            "\"hasAncestorField\""
+        ],
+        [
+            "<https://example.org/asko#hasApprovalRatio>",
+            "<http://www.w3.org/2000/01/rdf-schema#label>",
+            "\"hasApprovalRatio\""
+        ],
+        [
+            "<https://example.org/asko#hasApprovedUnits>",
+            "<http://www.w3.org/2000/01/rdf-schema#label>",
+            "\"hasApprovedUnits\""
+        ],
+        [
+            "<https://example.org/asko#hasAverageGrade>",
+            "<http://www.w3.org/2000/01/rdf-schema#label>",
+            "\"hasAverageGrade\""
+        ],
+        [
+            "<https://example.org/asko#hasCreditedUnits>",
+            "<http://www.w3.org/2000/01/rdf-schema#label>",
+            "\"hasCreditedUnits\""
+        ],
+        [
+            "<https://example.org/asko#hasEnrolledUnits>",
+            "<http://www.w3.org/2000/01/rdf-schema#label>",
+            "\"hasEnrolledUnits\""
+        ],
+        [
+            "<https://example.org/asko#hasEvaluations>",
+            "<http://www.w3.org/2000/01/rdf-schema#label>",
+            "\"hasEvaluations\""
+        ],
+        [
+            "<https://example.org/asko#hasOutstandingDebt>",
+            "<http://www.w3.org/2000/01/rdf-schema#label>",
+            "\"hasOutstandingDebt\""
+        ],
+        [
+            "<https://example.org/asko#hasPreviousQualificationGrade>",
+            "<http://www.w3.org/2000/01/rdf-schema#label>",
+            "\"hasPreviousQualificationGrade\""
+        ],
+        [
+            "<https://example.org/asko#hasScholarship>",
+            "<http://www.w3.org/2000/01/rdf-schema#label>",
+            "\"hasScholarship\""
+        ],
+        [
+            "<https://example.org/asko#hasTuitionFeesUpToDate>",
+            "<http://www.w3.org/2000/01/rdf-schema#label>",
+            "\"hasTuitionFeesUpToDate\""
+        ],
+        [
+            "<https://example.org/asko#hasUnitsWithoutEvaluations>",
+            "<http://www.w3.org/2000/01/rdf-schema#label>",
+            "\"hasUnitsWithoutEvaluations\""
+        ],
+        [
+            "<https://example.org/asko#isAcademicRecordOf>",
+            "<http://www.w3.org/2000/01/rdf-schema#label>",
+            "\"isAcademicRecordOf\""
+        ],
+        [
+            "<https://example.org/asko#studiesEducationalField>",
+            "<http://www.w3.org/2000/01/rdf-schema#label>",
+            "\"studiesEducationalField\""
+        ]
+    ],
+    "total_execution_seconds": 11.683847299776971,
+    "results": [
+        {
+            "test": "Unknown debt status",
+            "expected_consistent": true,
+            "actual_consistent": true,
+            "profile_checks": {
+                "not_entailed_FinancialObligationStudent": true,
+                "not_entailed_NoRecordedFinancialObligationStudent": true
+            },
+            "reasoning_seconds": 2.224679399980232,
+            "passed": true
+        },
+        {
+            "test": "Explicit debt",
+            "expected_consistent": true,
+            "actual_consistent": true,
+            "profile_checks": {
+                "entailed_FinancialObligationStudent": true,
+                "not_entailed_NoRecordedFinancialObligationStudent": true
+            },
+            "reasoning_seconds": 1.068720000097528,
+            "passed": true
+        },
+        {
+            "test": "Explicit absence of debt",
+            "expected_consistent": true,
+            "actual_consistent": true,
+            "profile_checks": {
+                "entailed_NoRecordedFinancialObligationStudent": true,
+                "not_entailed_FinancialObligationStudent": true
+            },
+            "reasoning_seconds": 1.1334739997982979,
+            "passed": true
+        },
+        {
+            "test": "Disjointness: FinancialObligationStudent AND NoRecordedFinancialObligationStudent",
+            "expected_consistent": false,
+            "actual_consistent": false,
+            "profile_checks": {},
+            "reasoning_seconds": 1.0000358000397682,
+            "passed": true
+        },
+        {
+            "test": "Disjointness: LowApprovalRecord AND HighApprovalRecord",
+            "expected_consistent": false,
+            "actual_consistent": false,
+            "profile_checks": {},
+            "reasoning_seconds": 0.8696081999223679,
+            "passed": true
+        },
+        {
+            "test": "Disjointness: LowApprovalRecord AND ModerateApprovalRecord",
+            "expected_consistent": false,
+            "actual_consistent": false,
+            "profile_checks": {},
+            "reasoning_seconds": 0.9283286998979747,
+            "passed": true
+        },
+        {
+            "test": "Disjointness: ModerateApprovalRecord AND HighApprovalRecord",
+            "expected_consistent": false,
+            "actual_consistent": false,
+            "profile_checks": {},
+            "reasoning_seconds": 0.8510423998814076,
+            "passed": true
+        },
+        {
+            "test": "Disjointness: NoEnrolledUnitsRecord AND NoEvaluationRecord",
+            "expected_consistent": false,
+            "actual_consistent": false,
+            "profile_checks": {},
+            "reasoning_seconds": 0.9442953001707792,
+            "passed": true
+        },
+        {
+            "test": "Disjointness: NoEnrolledUnitsRecord AND ZeroApprovalRecord",
+            "expected_consistent": false,
+            "actual_consistent": false,
+            "profile_checks": {},
+            "reasoning_seconds": 0.8802370000630617,
+            "passed": true
+        },
+        {
+            "test": "Disjointness: Student AND SemesterRecord",
+            "expected_consistent": false,
+            "actual_consistent": false,
+            "profile_checks": {},
+            "reasoning_seconds": 0.8896767999976873,
+            "passed": true
+        },
+        {
+            "test": "Contradictory debt values",
+            "expected_consistent": false,
+            "actual_consistent": false,
+            "profile_checks": {},
+            "reasoning_seconds": 0.8937496999278665,
+            "passed": true
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+
+PREFIX asko: <https://example.org/asko#>
+PREFIX elm: <http://data.europa.eu/snb/model/elm/>
+PREFIX aiiso: <http://purl.org/vocab/aiiso/schema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+        SELECT (COUNT(DISTINCT ?student) AS ?count)
+        WHERE {
+            ?student a asko:FinancialObligationStudent .
+        }
+        

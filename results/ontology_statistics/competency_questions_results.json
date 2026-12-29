@@ -1,0 +1,129 @@
+{
+    "total_questions": 11,
+    "passed_questions": 11,
+    "failed_questions": 0,
+    "success_rate": 1.0,
+    "results": [
+        {
+            "question_id": "CQ1",
+            "question": "How many individuals are classified as students?",
+            "asserted_result": 0,
+            "inferred_result": 4424,
+            "expected_asserted": 0,
+            "expected_inferred": 4424,
+            "asserted_query_seconds": 0.833895199932158,
+            "inferred_query_seconds": 0.09825460007414222,
+            "passed": true
+        },
+        {
+            "question_id": "CQ2",
+            "question": "How many academic records have an inferred approval ratio?",
+            "asserted_result": 0,
+            "inferred_result": 4244,
+            "expected_asserted": 0,
+            "expected_inferred": 4244,
+            "asserted_query_seconds": 0.04639229993335903,
+            "inferred_query_seconds": 0.13251739996485412,
+            "passed": true
+        },
+        {
+            "question_id": "CQ3",
+            "question": "How many records without enrolled units have no materialized approval ratio?",
+            "asserted_result": 180,
+            "inferred_result": 180,
+            "expected_asserted": 180,
+            "expected_inferred": 180,
+            "asserted_query_seconds": 0.0269212001003325,
+            "inferred_query_seconds": 0.023810199927538633,
+            "passed": true
+        },
+        {
+            "question_id": "CQ4",
+            "question": "How many students have academic difficulties?",
+            "asserted_result": 0,
+            "inferred_result": 1751,
+            "expected_asserted": 0,
+            "expected_inferred": 1751,
+            "asserted_query_seconds": 0.005582000128924847,
+            "inferred_query_seconds": 0.02669880003668368,
+            "passed": true
+        },
+        {
+            "question_id": "CQ5",
+            "question": "How many students have recorded financial obligations?",
+            "asserted_result": 0,
+            "inferred_result": 785,
+            "expected_asserted": 0,
+            "expected_inferred": 785,
+            "asserted_query_seconds": 0.006950800074264407,
+            "inferred_query_seconds": 0.015070399967953563,
+            "passed": true
+        },
+        {
+            "question_id": "CQ6",
+            "question": "How many students belong to the combined support profile?",
+            "asserted_result": 0,
+            "inferred_result": 475,
+            "expected_asserted": 0,
+            "expected_inferred": 475,
+            "asserted_query_seconds": 0.005726699950173497,
+            "inferred_query_seconds": 0.01129900012165308,
+            "passed": true
+        },
+        {
+            "question_id": "CQ7",
+            "question": "How many students belong to the scholarship support profile?",
+            "asserted_result": 0,
+            "inferred_result": 263,
+            "expected_asserted": 0,
+            "expected_inferred": 263,
+            "asserted_query_seconds": 0.005907600047066808,
+            "inferred_query_seconds": 0.008653800003230572,
+            "passed": true
+        },
+        {
+            "question_id": "CQ8",
+            "question": "How many direct educational field relationships are available?",
+            "asserted_result": 0,
+            "inferred_result": 4424,
+            "expected_asserted": 0,
+            "expected_inferred": 4424,
+            "asserted_query_seconds": 0.003997200168669224,
+            "inferred_query_seconds": 0.04584919987246394,
+            "passed": true
+        },
+        {
+            "question_id": "CQ9",
+            "question": "How many ancestor educational field relationships are available?",
+            "asserted_result": 0,
+            "inferred_result": 8248,
+            "expected_asserted": 0,
+            "expected_inferred": 8248,
+            "asserted_query_seconds": 0.0038333998527377844,
+            "inferred_query_seconds": 0.06431940011680126,
+            "passed": true
+        },
+        {
+            "question_id": "CQ10",
+            "question": "How many inverse academic relationships are available?",
+            "asserted_result": 0,
+            "inferred_result": 4424,
+            "expected_asserted": 0,
+            "expected_inferred": 4424,
+            "asserted_query_seconds": 0.0031013002153486013,
+            "inferred_query_seconds": 0.04175020009279251,
+            "passed": true
+        },
+        {
+            "question_id": "CQ11",
+            "question": "How many transitive ISCED-F relationships are available?",
+            "asserted_result": 0,
+            "inferred_result": 31,
+            "expected_asserted": 0,
+            "expected_inferred": 31,
+            "asserted_query_seconds": 0.003900500014424324,
+            "inferred_query_seconds": 0.003625700017437339,
+            "passed": true
+        }
+    ]
+}

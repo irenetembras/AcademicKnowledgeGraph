@@ -1,0 +1,169 @@
+{
+    "structure": {
+        "base_schema": {
+            "triples": 171,
+            "named_classes": {
+                "total": 11,
+                "project": 3,
+                "external": 8
+            },
+            "object_properties": {
+                "total": 12,
+                "project": 5,
+                "external": 7
+            },
+            "datatype_properties": {
+                "total": 16,
+                "project": 13,
+                "external": 3
+            },
+            "annotation_properties": {
+                "total": 1,
+                "project": 0,
+                "external": 1
+            },
+            "named_individuals": 0,
+            "anonymous_restrictions": 0
+        },
+        "reasoning_schema": {
+            "triples": 545,
+            "named_classes": {
+                "total": 26,
+                "project": 18,
+                "external": 8
+            },
+            "object_properties": {
+                "total": 12,
+                "project": 5,
+                "external": 7
+            },
+            "datatype_properties": {
+                "total": 16,
+                "project": 13,
+                "external": 3
+            },
+            "annotation_properties": {
+                "total": 1,
+                "project": 0,
+                "external": 1
+            },
+            "named_individuals": 1,
+            "anonymous_restrictions": 20
+        },
+        "asserted_graph": {
+            "triples": 80088,
+            "named_classes": {
+                "total": 11,
+                "project": 3,
+                "external": 8
+            },
+            "object_properties": {
+                "total": 12,
+                "project": 5,
+                "external": 7
+            },
+            "datatype_properties": {
+                "total": 16,
+                "project": 13,
+                "external": 3
+            },
+            "annotation_properties": {
+                "total": 1,
+                "project": 0,
+                "external": 1
+            },
+            "named_individuals": 8896,
+            "anonymous_restrictions": 0
+        },
+        "inferred_graph": {
+            "triples": 122830,
+            "named_classes": {
+                "total": 26,
+                "project": 18,
+                "external": 8
+            },
+            "object_properties": {
+                "total": 12,
+                "project": 5,
+                "external": 7
+            },
+            "datatype_properties": {
+                "total": 16,
+                "project": 13,
+                "external": 3
+            },
+            "annotation_properties": {
+                "total": 1,
+                "project": 0,
+                "external": 1
+            },
+            "named_individuals": 8897,
+            "anonymous_restrictions": 20
+        }
+    },
+    "logical_complexity": {
+        "subclass_axioms": 21,
+        "equivalent_class_axioms": 16,
+        "disjointness_axioms": 8,
+        "intersection_expressions": 17,
+        "union_expressions": 2,
+        "existential_restrictions": 11,
+        "universal_restrictions": 0,
+        "value_restrictions": 9,
+        "datatype_restrictions": 8,
+        "inverse_property_axioms": 3,
+        "property_chain_axioms": 2,
+        "transitive_properties": 1,
+        "functional_properties": 13,
+        "swrl_rules": 1
+    },
+    "property_chains": [
+        {
+            "inferred_property": "https://example.org/asko#studiesEducationalField",
+            "chain": [
+                "https://example.org/asko#enrolledIn",
+                "http://data.europa.eu/snb/model/elm/ISCEDFCode"
+            ],
+            "length": 2
+        },
+        {
+            "inferred_property": "https://example.org/asko#hasAncestorField",
+            "chain": [
+                "https://example.org/asko#studiesEducationalField",
+                "http://www.w3.org/2004/02/skos/core#broaderTransitive"
+            ],
+            "length": 2
+        }
+    ],
+    "swrl_rules": [
+        {
+            "rule": "https://example.org/asko#approval_ratio_rule",
+            "body_atoms": 5,
+            "head_atoms": 1,
+            "builtin_atoms": 2
+        }
+    ],
+    "knowledge_enrichment": {
+        "original_triples": 80088,
+        "final_triples": 122830,
+        "additional_triples": 42742,
+        "relative_growth_percent": 53.36879432624114,
+        "schema_growth": 374,
+        "materialized_class_memberships": 20976,
+        "materialized_data_assertions": 4244,
+        "materialized_object_assertions": 17127,
+        "total_selected_materialized_facts": 42347,
+        "remaining_triple_difference": 21
+    },
+    "difference_analysis": {
+        "new_ground_triples": 42427,
+        "new_ground_schema_triples": 80,
+        "new_ground_selected_facts": 42347,
+        "other_new_ground_triples": 0,
+        "base_schema_blank_node_triples": 0,
+        "reasoning_schema_blank_node_triples": 315,
+        "asserted_graph_blank_node_triples": 0,
+        "inferred_graph_blank_node_triples": 315,
+        "other_ground_examples": []
+    }
+}

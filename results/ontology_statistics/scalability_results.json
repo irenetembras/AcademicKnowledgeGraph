@@ -1,0 +1,62 @@
+{
+    "random_seed": 42,
+    "timeout_seconds": 120,
+    "results": [
+        {
+            "students": 100,
+            "academic_records": 100,
+            "asserted_triples": 2256,
+            "inferred_ratios": 94,
+            "stage1_seconds": 1.1893537000287324,
+            "stage2_seconds": 4.794578499859199,
+            "total_reasoning_seconds": 5.983932199887931,
+            "status": "completed",
+            "peak_sampled_rss_mb": 475.1640625,
+            "wall_clock_seconds": 11.742549499962479
+        },
+        {
+            "students": 250,
+            "academic_records": 250,
+            "asserted_triples": 4956,
+            "inferred_ratios": 234,
+            "stage1_seconds": 1.0487283000256866,
+            "stage2_seconds": 15.629796900087968,
+            "total_reasoning_seconds": 16.678525200113654,
+            "status": "completed",
+            "peak_sampled_rss_mb": 503.09765625,
+            "wall_clock_seconds": 22.369255800032988
+        },
+        {
+            "students": 500,
+            "academic_records": 500,
+            "asserted_triples": 9456,
+            "inferred_ratios": 461,
+            "stage1_seconds": 1.204484400106594,
+            "stage2_seconds": 72.76845709979534,
+            "total_reasoning_seconds": 73.97294149990194,
+            "status": "completed",
+            "peak_sampled_rss_mb": 564.95703125,
+            "wall_clock_seconds": 79.724539199844
+        },
+        {
+            "students": 1000,
+            "status": "timeout",
+            "timeout_seconds": 120,
+            "total_reasoning_seconds": null,
+            "peak_sampled_rss_mb": 567.85546875,
+            "wall_clock_seconds": 120.37265829998069
+        },
+        {
+            "students": 4424,
+            "academic_records": 4424,
+            "asserted_triples": 80088,
+            "inferred_ratios": 4244,
+            "stage1_seconds": 4.319993499899283,
+            "stage2_seconds": 10071.040115399985,
+            "total_reasoning_seconds": 10075.360108899884,
+            "peak_sampled_rss_mb": null,
+            "status": "completed",
+            "source": "previous_full_graph_execution"
+        }
+    ]
+}
